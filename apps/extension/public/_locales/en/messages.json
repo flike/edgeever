@@ -153,9 +153,6 @@
       }
     }
   },
-  "discourseLoadedPosts": {
-    "message": "Posts loaded at capture time"
-  },
   "sourceLabel": {
     "message": "Source"
   },
@@ -509,9 +506,6 @@
   },
   "videoNotRead": {
     "message": "Could not read this video."
-  },
-  "feishuEmbeddedMedia": {
-    "message": "Embedded media"
   },
   "videoSourceLabel": {
     "message": "Source"
